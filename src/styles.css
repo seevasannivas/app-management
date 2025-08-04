@@ -1,1 +1,27 @@
 /* You can add global styles to this file, and also import other style files */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
+
+.success-snackbar {
+  background-color: #16a34a !important; /* Tailwind's green-600 */
+  color: white !important; 
+  font-weight: 500;
+  border-radius: 0.375rem; /* Tailwind's rounded-md */
+}
+
+.error-snackbar {
+  background-color: #dc2626 !important; /* Tailwind red-600 */
+  color: white !important;
+  font-weight: 500;
+  border-radius: 0.375rem; /* Tailwind rounded-md */
+}
+
+
+
+
+
+
