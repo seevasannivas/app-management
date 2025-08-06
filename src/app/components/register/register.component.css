@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🧾 Define CSS variable globally */
+:root {
+  --appColor: #002544;
+  --appColorHover: #001c36; /* darker shade for hover */
+}

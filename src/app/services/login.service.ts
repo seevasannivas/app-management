@@ -11,6 +11,7 @@ export class LoginService {
     loggedIn : false
   };
 
+
   private loginData = [
     {
       email : "admin123@gmail.com",
@@ -34,6 +35,17 @@ export class LoginService {
       return throwError(()=> new Error("Invalid email or password"))
      }
      
+  }
+
+  register(registerData : any):Observable<boolean>{
+    let isUser = this.loginData.find((data)=> (data.email === registerData.email));
+    if(isUser){
+      return throwError(()=> new Error("Email already exists!"))
+    }
+    else{
+      this.loginData.push(registerData);
+      return of (true)
+    }
   }
 
 
